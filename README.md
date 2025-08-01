@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Mary Rojas!
 
-<!--
-**mcrojas/mcrojas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Front-End Developer | UI & UX Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate **Front-end Developer** with over 10 years of experience specializing in high-performance, responsive websites and scalable web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Top Skills & Technologies
+
+- **JavaScript (ES6+)** | **ReactJS (Hooks, Redux, Next.js)** | **Vue.js** | **jQuery**
+- **HTML5** | **CSS3 (Grid, Flexbox)** | **SASS**
+- **TailwindCSS** | **Bootstrap** | **Material UI**
+- **PHP** | **NestJS**
+- **WordPress (ACF, Elementor)**
+- **UI Frameworks:** BEM, AlpineJS
+
+### 💡 About Me
+
+- 🖥️ Expert in crafting pixel-perfect, responsive designs with modern CSS & JavaScript.
+- 🤝 Collaborative problem-solver focused on quality code & superior user experiences.
+- 🔗 Backend integration: Laravel (PHP), WordPress (ACF, Elementor).
+- 📈 Dedicated to continuous learning and adopting best practices.
+
+### 🌟 Featured Projects
+
+- [UX Design Institute](https://www.uxdesigninstitute.com/) — Modern, user-centered design for a leading online education platform.
+- [VentureWave Capital](https://venturewave.capital/) — High-performance, scalable web solutions for the venture capital industry.
+
+### 🌐 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/mcrojasp/)
+- [Portfolio Website](https://mcrojas.github.io/portfolio/)
+
+---
+
+> “Quality is not an act, it is a habit.” – Aristotle
+
+Thanks for visiting my profile! Let’s build something great together.
